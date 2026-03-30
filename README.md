@@ -1,5 +1,5 @@
 # iyf-s10-week-02-Wynnexdev
-Week {Number}: {Project Title}
+Week {02}: {CSS Mastery & Responsive Portfolio}
 
 ## Author
 - Winnie Mwangi
